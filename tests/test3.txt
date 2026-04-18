@@ -1,0 +1,4 @@
+# Test 3 : boucle repeter
+repeter 4 {
+    afficher("bonjour")
+}

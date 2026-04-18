@@ -1,0 +1,2 @@
+# Test 4 : erreur semantique
+afficher(y)

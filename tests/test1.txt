@@ -1,0 +1,5 @@
+# Test 1 : variables et calculs
+x = 10
+y = 5
+z = x + y * 2
+afficher(z)

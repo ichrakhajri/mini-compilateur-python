@@ -1,0 +1,4 @@
+# Test 5 : division par zero
+x = 10
+y = 0
+afficher(x / y)
